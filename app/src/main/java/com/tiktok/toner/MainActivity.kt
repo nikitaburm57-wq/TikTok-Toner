@@ -96,8 +96,13 @@ fun TonerApp() {
 
                 Row(
                     verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Box(
+           Text(
+    "TikTok.\nВ твоём стиле.",
+    color = Ink,
+    fontSize = 30.sp,
+    lineHeight = 35.sp,
+    fontWeight = FontWeight.ExtraBold
+)
                         modifier = Modifier
                             .size(48.dp)
                             .background(
